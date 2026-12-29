@@ -1,0 +1,522 @@
+[
+{
+"n": 1,
+"name": "Rain bed",
+"shot": "S01",
+"a": 0,
+"b": 1259,
+"db": "-26 dB",
+"kind": "rain",
+"g": "Ambience"
+},
+{
+"n": 2,
+"name": "Rain alone, lifted",
+"shot": "S26",
+"a": 690,
+"b": 749,
+"db": "-20 dB",
+"kind": "rain",
+"g": "Ambience"
+},
+{
+"n": 3,
+"name": "Canyon wind",
+"shot": "S01",
+"a": 0,
+"b": 689,
+"db": "-30 dB",
+"kind": "wind",
+"g": "Ambience"
+},
+{
+"n": 4,
+"name": "Canyon wind returns",
+"shot": "S27",
+"a": 810,
+"b": 1095,
+"db": "-30 dB",
+"kind": "wind",
+"g": "Ambience"
+},
+{
+"n": 5,
+"name": "Wind, open sky",
+"shot": "S40",
+"a": 1160,
+"b": 1259,
+"db": "-32 dB",
+"kind": "wind",
+"g": "Ambience"
+},
+{
+"n": 6,
+"name": "Storm breaks, thunder",
+"shot": "S04",
+"a": 92,
+"b": 130,
+"db": "-18 dB",
+"kind": "thunder",
+"g": "Ambience"
+},
+{
+"n": 7,
+"name": "Thunder under full power",
+"shot": "S33",
+"a": 998,
+"b": 1059,
+"db": "-20 dB",
+"kind": "thunder",
+"g": "Ambience"
+},
+{
+"n": 8,
+"name": "Last thunder, far",
+"shot": "S40",
+"a": 1172,
+"b": 1236,
+"db": "-28 dB",
+"kind": "thunder",
+"g": "Ambience"
+},
+{
+"n": 9,
+"name": "Last stone settles",
+"shot": "S01",
+"a": 26,
+"b": 37,
+"db": "-18 dB",
+"kind": "click",
+"g": "Movement"
+},
+{
+"n": 10,
+"name": "Ledge breaks",
+"shot": "S05",
+"a": 115,
+"b": 131,
+"db": "-9 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 11,
+"name": "Stones circle",
+"shot": "S02",
+"a": 36,
+"b": 89,
+"db": "-26 dB",
+"kind": "shimmer",
+"g": "Movement"
+},
+{
+"n": 12,
+"name": "Wing beat, launch",
+"shot": "S09",
+"a": 190,
+"b": 204,
+"db": "-12 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 13,
+"name": "Falls out of the cloud",
+"shot": "S05",
+"a": 105,
+"b": 115,
+"db": "-14 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 14,
+"name": "Slabs tear loose",
+"shot": "S10",
+"a": 205,
+"b": 213,
+"db": "-14 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 15,
+"name": "Slab breaks",
+"shot": "S10",
+"a": 215,
+"b": 227,
+"db": "-10 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 16,
+"name": "Stack falls",
+"shot": "S06",
+"a": 130,
+"b": 144,
+"db": "-12 dB",
+"kind": "clack",
+"g": "Movement"
+},
+{
+"n": 17,
+"name": "Dive",
+"shot": "S12",
+"a": 240,
+"b": 252,
+"db": "-12 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 18,
+"name": "Tail carves stone",
+"shot": "S14",
+"a": 295,
+"b": 313,
+"db": "-14 dB",
+"kind": "scrape",
+"g": "Movement"
+},
+{
+"n": 19,
+"name": "Pillar breaks",
+"shot": "S16",
+"a": 370,
+"b": 389,
+"db": "-9 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 20,
+"name": "Heavy step inside the fire",
+"shot": "S20",
+"a": 487,
+"b": 496,
+"db": "-14 dB",
+"kind": "thud",
+"g": "Movement"
+},
+{
+"n": 21,
+"name": "Second step, closer",
+"shot": "S20",
+"a": 507,
+"b": 516,
+"db": "-12 dB",
+"kind": "thud",
+"g": "Movement"
+},
+{
+"n": 22,
+"name": "Palm shuts the jaw",
+"shot": "S20",
+"a": 531,
+"b": 540,
+"db": "-10 dB",
+"kind": "thud",
+"g": "Movement"
+},
+{
+"n": 23,
+"name": "Tail coils round the ankle",
+"shot": "S21",
+"a": 563,
+"b": 570,
+"db": "-14 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 24,
+"name": "The upward yank",
+"shot": "S21",
+"a": 575,
+"b": 583,
+"db": "-10 dB",
+"kind": "thud",
+"g": "Movement"
+},
+{
+"n": 25,
+"name": "Palm drives",
+"shot": "S23",
+"a": 615,
+"b": 623,
+"db": "-12 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 26,
+"name": "Body falls",
+"shot": "S24",
+"a": 649,
+"b": 675,
+"db": "-14 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 27,
+"name": "Claw digs, stone cracks",
+"shot": "S31",
+"a": 930,
+"b": 957,
+"db": "-14 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 28,
+"name": "Dragon launches",
+"shot": "S34",
+"a": 1040,
+"b": 1050,
+"db": "-10 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 29,
+"name": "Telekinetic launches",
+"shot": "S35",
+"a": 1055,
+"b": 1063,
+"db": "-10 dB",
+"kind": "whoosh",
+"g": "Movement"
+},
+{
+"n": 30,
+"name": "Stones fall in the smoke",
+"shot": "S40",
+"a": 1162,
+"b": 1189,
+"db": "-22 dB",
+"kind": "crack",
+"g": "Movement"
+},
+{
+"n": 31,
+"name": "Jaw flame and roar",
+"shot": "S08",
+"a": 158,
+"b": 187,
+"db": "-16 dB",
+"kind": "roar",
+"g": "Energy and blasts"
+},
+{
+"n": 32,
+"name": "Calm hum, cut dead when the stack falls",
+"shot": "S02",
+"a": 36,
+"b": 130,
+"db": "-24 dB",
+"kind": "hum",
+"g": "Energy and blasts"
+},
+{
+"n": 33,
+"name": "Wall opens",
+"shot": "S11",
+"a": 227,
+"b": 252,
+"db": "-18 dB",
+"kind": "shimmer",
+"g": "Energy and blasts"
+},
+{
+"n": 34,
+"name": "Grip strain",
+"shot": "S15",
+"a": 328,
+"b": 395,
+"db": "-16 dB",
+"kind": "hum",
+"g": "Energy and blasts"
+},
+{
+"n": 35,
+"name": "Burn-out flare",
+"shot": "S17",
+"a": 396,
+"b": 407,
+"db": "-10 dB",
+"kind": "flame",
+"g": "Energy and blasts"
+},
+{
+"n": 36,
+"name": "Breath in",
+"shot": "S18",
+"a": 408,
+"b": 422,
+"db": "-16 dB",
+"kind": "riser",
+"g": "Energy and blasts"
+},
+{
+"n": 37,
+"name": "Blue fire stream",
+"shot": "S19",
+"a": 423,
+"b": 531,
+"db": "-13 dB",
+"kind": "flame",
+"g": "Energy and blasts"
+},
+{
+"n": 38,
+"name": "Fire bends",
+"shot": "S19",
+"a": 433,
+"b": 482,
+"db": "-20 dB",
+"kind": "shimmer",
+"g": "Energy and blasts"
+},
+{
+"n": 39,
+"name": "Palm charge",
+"shot": "S22",
+"a": 588,
+"b": 614,
+"db": "-20 dB",
+"kind": "hum",
+"g": "Energy and blasts"
+},
+{
+"n": 40,
+"name": "Core gathers",
+"shot": "S27",
+"a": 810,
+"b": 839,
+"db": "-16 dB",
+"kind": "riser",
+"g": "Energy and blasts"
+},
+{
+"n": 41,
+"name": "Needle volley",
+"shot": "S28",
+"a": 840,
+"b": 869,
+"db": "-13 dB",
+"kind": "shimmer",
+"g": "Energy and blasts"
+},
+{
+"n": 42,
+"name": "Far blasts, late",
+"shot": "S29",
+"a": 878,
+"b": 909,
+"db": "-22 dB",
+"kind": "thud",
+"g": "Energy and blasts"
+},
+{
+"n": 43,
+"name": "Blue ignition",
+"shot": "S32",
+"a": 968,
+"b": 997,
+"db": "-9 dB",
+"kind": "flame",
+"g": "Energy and blasts"
+},
+{
+"n": 44,
+"name": "Both at full power",
+"shot": "S33",
+"a": 998,
+"b": 1059,
+"db": "-10 dB",
+"kind": "hum",
+"g": "Energy and blasts"
+},
+{
+"n": 45,
+"name": "Converge riser",
+"shot": "S35",
+"a": 1063,
+"b": 1095,
+"db": "-14 dB",
+"kind": "riser",
+"g": "Energy and blasts"
+},
+{
+"n": 46,
+"name": "Dragon breathing, low flame",
+"shot": "S41",
+"a": 1190,
+"b": 1259,
+"db": "-26 dB",
+"kind": "flame",
+"g": "Energy and blasts"
+},
+{
+"n": 47,
+"name": "HIT 1 boom on contact",
+"shot": "S12",
+"a": 253,
+"b": 289,
+"db": "-4 dB",
+"kind": "boom",
+"g": "Impacts"
+},
+{
+"n": 48,
+"name": "Wall shatters",
+"shot": "S13",
+"a": 260,
+"b": 283,
+"db": "-10 dB",
+"kind": "shimmer",
+"g": "Impacts"
+},
+{
+"n": 49,
+"name": "HIT 2 boom on contact",
+"shot": "S23",
+"a": 630,
+"b": 663,
+"db": "-3 dB",
+"kind": "boom",
+"g": "Impacts"
+},
+{
+"n": 50,
+"name": "Violet burst",
+"shot": "S24",
+"a": 641,
+"b": 655,
+"db": "-8 dB",
+"kind": "boom",
+"g": "Impacts"
+},
+{
+"n": 51,
+"name": "Crater thud, tail ends 551",
+"shot": "S25",
+"a": 676,
+"b": 689,
+"db": "-6 dB",
+"kind": "thud",
+"g": "Impacts"
+},
+{
+"n": 52,
+"name": "HIT 3 boom, delayed 11 frames",
+"shot": "S39",
+"a": 1110,
+"b": 1199,
+"db": "-1 dB",
+"kind": "boom",
+"g": "Impacts"
+}
+]

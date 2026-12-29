@@ -1,0 +1,15 @@
+renders/
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+film/.live/
+*.blend
+sound/orchestra/
+sound/taiko/
+sound/film/
+sound/pro/
+sound/stems/
+sound/mix/
+.venv/
+.DS_Store
