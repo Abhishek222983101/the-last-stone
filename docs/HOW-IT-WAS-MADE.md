@@ -1,5 +1,7 @@
 # How it was made
 
+[**▶ Watch the film first**](https://x.com/abhishekislinux/status/2137933303508574518)
+
 The whole path from an empty folder to a finished film, with the reasons and the mistakes. It took three days, 27 to 29 December 2026, on one laptop.
 
 If you only want to run it, go to [SETUP](SETUP.md). If you want to change it, go to [MAKE-YOUR-OWN](MAKE-YOUR-OWN.md).

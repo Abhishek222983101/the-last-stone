@@ -1,5 +1,7 @@
 # All 41 shots
 
+[**▶ Watch the film first**](https://x.com/abhishekislinux/status/2137933303508574518)
+
 Every picture here is a frame of the finished film. Each shot has three jobs: get ready, hit, and let it land. The last line of each shot says why the cut is there.
 
 `python studio.py shot S16` renders any of them. `python studio.py shots` lists them.

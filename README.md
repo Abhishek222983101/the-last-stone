@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://x.com/abhishekislinux"><!-- X-POST-LINK --><img src="docs/assets/banner.svg" alt="The Last Stone. A dragon and a calm figure face each other in the rain over a small stack of stones." width="100%"></a>
+<a href="https://x.com/abhishekislinux/status/2137933303508574518"><img src="docs/assets/banner.svg" alt="The Last Stone. A dragon and a calm figure face each other in the rain over a small stack of stones." width="100%"></a>
 
 <br>
 
@@ -19,7 +19,7 @@ Every bone, punch, flame and raindrop is Python running in Blender. No AI video,
 
 <br>
 
-[**▶ Watch it**](https://x.com/abhishekislinux)<!-- X-POST-LINK --> &nbsp;·&nbsp;
+[**▶ Watch it**](https://x.com/abhishekislinux/status/2137933303508574518) &nbsp;·&nbsp;
 [**🚀 Run it**](#run-it-yourself) &nbsp;·&nbsp;
 [**🛠️ How it was made**](#how-it-was-made) &nbsp;·&nbsp;
 [**🎨 Make your own**](#make-your-own) &nbsp;·&nbsp;
@@ -46,8 +46,8 @@ Every bone, punch, flame and raindrop is Python running in Blender. No AI video,
 | **What you can do with it** | Render the film, look at any frame as bare 3D models, recolour the dragon, write your own shot with the same fighters, or take the anime shader into your own project. |
 
 <div align="center">
-<a href="https://x.com/abhishekislinux"><!-- X-POST-LINK --><img src="docs/assets/watch.jpg" alt="Watch the full 42 second film with sound" width="72%"></a>
-<br><sub>The full film with sound. Prefer a file? <a href="media/the-last-stone-540p.mp4">Small version in this repo</a>.</sub>
+<a href="https://x.com/abhishekislinux/status/2137933303508574518"><img src="docs/assets/watch.jpg" alt="Watch the full 42 second film with sound" width="72%"></a>
+<br><sub><a href="https://x.com/abhishekislinux/status/2137933303508574518">The full film with sound, on X</a>. Prefer a file? <a href="media/the-last-stone-540p.mp4">Small version in this repo</a>.</sub>
 </div>
 
 ## See it
